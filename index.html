@@ -14,10 +14,34 @@ h1{font-size:24px;letter-spacing:-.7px;margin:0}h2{font-size:22px;line-height:1.
 small,.muted{font-size:13px;color:#62716b}section{background:#fff;border:1px solid #dde5e1;border-radius:16px;padding:16px;margin-bottom:12px}
 button,select,input,textarea{font:inherit}button,select{border:1px solid #d5dfd9;border-radius:10px;background:white;color:inherit;padding:12px;min-height:44px;cursor:pointer;touch-action:manipulation}button:disabled{opacity:.5;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #6fb5a1;outline-offset:2px}.primary{background:var(--green);border-color:var(--green);color:#fff;font-weight:650}.wide{width:100%}.row{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}.row>*{min-width:0}.settings{display:grid;grid-template-columns:1fr 1fr;gap:10px}.settings label{display:grid;gap:5px}.category{display:flex;align-items:center;gap:10px;min-height:45px;padding:6px 0;cursor:pointer}.category input{width:21px;height:21px;accent-color:var(--green)}.category small{margin-left:auto}.option{display:flex;gap:10px;align-items:center;text-align:left;width:100%;min-height:56px;margin:10px 0;padding:14px;line-height:1.4}.option b{font-size:14px;color:#63736b}.good{background:#ddf3e9!important;border-color:#218052;color:#155537;opacity:1!important}.bad{background:#fde8e4!important;border-color:#a93c30;color:#8b2c20;opacity:1!important}progress{height:8px;width:100%;accent-color:var(--green);margin:10px 0}#clock{font-size:24px;font-variant-numeric:tabular-nums}#feedback{min-height:23px;font-size:14px;margin:12px 0}.metric{font-size:25px;font-weight:750;letter-spacing:-.6px;font-variant-numeric:tabular-nums}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.actions{display:grid;gap:8px;margin-top:16px}table{width:100%;border-collapse:collapse;font-size:13px}td,th{text-align:left;padding:9px 4px;border-bottom:1px solid #e9eeeb;font-variant-numeric:tabular-nums}th{color:#5a6a62;font-weight:550}#account{margin-bottom:12px}#account:not(:empty){padding:0}#account .accountbody{padding:13px}#account-toggle{width:100%;text-align:left;padding:12px;display:flex;justify-content:space-between;align-items:center}#auth-form{display:grid;gap:8px;margin-top:10px}#auth-form input,textarea{width:100%;padding:12px;border:1px solid #cbd7d0;border-radius:9px;background:#fff;color:inherit}#auth-form .row button{flex:1}#sync-status{font-size:12px;margin-top:6px;line-height:1.4}#sync-status:empty{display:none}#message,#auth-msg{font-size:13px;color:#8b4323;white-space:pre-wrap}#account-email{overflow-wrap:anywhere}textarea{height:270px}details summary{cursor:pointer}details summary::marker{color:#789388}.review{border-top:1px solid #e3eae6;padding-top:10px;margin-top:10px}.review p{margin:4px 0}.tag{font-size:12px;background:#e9f3ee;border-radius:999px;padding:5px 9px;color:#21604b}.foot{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.foot button{font-size:13px;min-height:38px;padding:8px}.sr-only{position:absolute;left:-9999px}@media(min-width:560px){main{padding:28px 20px}section{padding:22px}}
  .dash-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 10px;margin:18px 0}.dash-metrics .metric{font-size:23px}.coverage{border-top:1px solid #e3eae6;padding-top:14px;margin-bottom:14px}.coverage-row{margin-top:8px}.coverage progress{height:6px;margin:3px 0 7px}.question-stat{border-top:1px solid #e3eae6;padding:12px 0}.question-stat p{margin:4px 0 8px;line-height:1.4}.state-tag{border-radius:999px;padding:4px 8px;font-size:12px;background:#edf1ef;color:#52615a}.state-tag.review{background:#fbe7d9;color:#99491f}.state-tag.learned{background:#dcefe5;color:#145c3f}.dash-sort,.priority{display:grid;gap:6px;margin-top:12px}.settings select{width:100%;min-width:0}.dash-sort select{width:100%}
+
+/* Composition view: large hit targets, natural word wrapping, no auto-advance. */
+.quiz-shell h2{margin:12px 0 17px}
+.builder{display:grid;gap:12px}
+.sentence{min-height:86px;background:#f5f9f7;border:1px dashed #98b6a9;border-radius:13px;padding:10px;display:flex;align-content:flex-start;align-items:center;flex-wrap:wrap;gap:7px}
+.word-bank{display:flex;flex-wrap:wrap;align-items:flex-start;gap:8px}
+.word-chip{font-size:16px;font-weight:550;padding:10px 13px;min-height:46px;border:1px solid #cfddd5;border-radius:10px;box-shadow:0 1px 1px #20342708;white-space:normal;overflow-wrap:anywhere;max-width:100%}
+.word-chip.selected{background:#e4efe9;border-color:#a6c6b6;color:#164d3c}
+.word-chip.focused{background:#176650;color:white;border-color:#176650;outline:2px solid #a6c6b6;outline-offset:2px}
+.word-chip.used{opacity:.25;background:#edf0ee}
+.word-chip:disabled{cursor:default}
+.edit-controls{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.edit-controls button{font-size:13px;min-height:40px;padding:8px 10px}
+.edit-controls small{flex:1;min-width:110px}
+.bank-heading{margin-top:3px}
+#feedback:empty{display:none}
+.answer-feedback{border-radius:12px;padding:13px;background:#eef5f1;border:1px solid #b9d9c9;color:#1a4d38}
+.answer-feedback.revise{background:#fff5ea;border-color:#ecd0ae;color:#7a461c}
+.answer-feedback p{margin:7px 0;line-height:1.4}
+.target-answer{font-size:18px;font-weight:700;color:#172622}
+.error-tags{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0}.error-tags .state-tag{margin:0}
+.builder .actions{margin-top:0}.quiz-shell .foot{margin-bottom:0}
+.error-summary{border-top:1px solid #e3eae6;padding-top:12px;margin-bottom:12px}
+@media(max-width:375px){.word-chip{padding:10px;font-size:15px}.dash-metrics .metric{font-size:21px}td,th{padding:8px 3px;font-size:12px}}
 </style>
 <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.js"></script>
-<script defer src="bank-v3.js"></script>
-<script defer src="app-v3.js"></script>
+<script defer src="bank-v4.js"></script>
+<script defer src="app-v4.js"></script>
 </head>
 <body><main><header><h1>English Recall</h1><span class="tag" id="top-status">Practice</span></header>
 <section id="account"></section><div id="message" role="status"></div><div id="app"></div></main></body>
