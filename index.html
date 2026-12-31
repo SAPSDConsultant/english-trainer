@@ -38,10 +38,12 @@ button,select,input,textarea{font:inherit}button,select{border:1px solid #d5dfd9
 .builder .actions{margin-top:0}.quiz-shell .foot{margin-bottom:0}
 .error-summary{border-top:1px solid #e3eae6;padding-top:12px;margin-bottom:12px}
 @media(max-width:375px){.word-chip{padding:10px;font-size:15px}.dash-metrics .metric{font-size:21px}td,th{padding:8px 3px;font-size:12px}}
+
+.field{display:grid;gap:6px;margin-top:12px}.field input,.field textarea,.field select{width:100%;min-width:0;padding:12px;border:1px solid #cbd7d0;border-radius:9px;background:#fff;color:inherit}.field textarea{height:auto;min-height:72px;resize:vertical}.phrase-form{display:grid;gap:7px}.phrase-row{border-top:1px solid #e3eae6;padding:14px 0}.phrase-row strong{display:block;margin:7px 0}.phrase-row p{margin:6px 0}.phrase-answer{font-size:17px;font-weight:600;line-height:1.4}.version-entry{margin:9px 0;padding:9px;background:#f3f6f4;border-radius:8px}.version-entry p{margin:5px 0}.danger-outline{color:#8b4323}.quiz-footer button{flex:1;white-space:nowrap;font-size:13px}.phrase-row details{margin-top:10px}.phrase-form #phrase-msg:empty{display:none}
 </style>
 <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.js"></script>
 <script defer src="bank-v5.js"></script>
-<script defer src="app-v5.js"></script>
+<script defer src="app-v6.js"></script>
 </head>
 <body><main><header><h1>English Recall</h1><span class="tag" id="top-status">Practice</span></header>
 <section id="account"></section><div id="message" role="status"></div><div id="app"></div></main></body>
