@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f5f7f6">
+<title>English Recall</title>
+<style>
+:root{font:16px system-ui,sans-serif;color:#172622;background:#f5f7f6;--green:#176650}
+*{box-sizing:border-box}
+body{margin:0}main{max-width:620px;margin:auto;padding:16px 14px max(22px,env(safe-area-inset-bottom))}
+header{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
+h1{font-size:24px;letter-spacing:-.7px;margin:0}h2{font-size:22px;line-height:1.35;margin:12px 0 18px}h3{font-size:17px;margin:18px 0 10px}
+small,.muted{font-size:13px;color:#62716b}section{background:#fff;border:1px solid #dde5e1;border-radius:16px;padding:16px;margin-bottom:12px}
+button,select,input,textarea{font:inherit}button,select{border:1px solid #d5dfd9;border-radius:10px;background:white;color:inherit;padding:12px;min-height:44px;cursor:pointer;touch-action:manipulation}button:disabled{opacity:.5;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #6fb5a1;outline-offset:2px}.primary{background:var(--green);border-color:var(--green);color:#fff;font-weight:650}.wide{width:100%}.row{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}.row>*{min-width:0}.settings{display:grid;grid-template-columns:1fr 1fr;gap:10px}.settings label{display:grid;gap:5px}.category{display:flex;align-items:center;gap:10px;min-height:45px;padding:6px 0;cursor:pointer}.category input{width:21px;height:21px;accent-color:var(--green)}.category small{margin-left:auto}.option{display:flex;gap:10px;align-items:center;text-align:left;width:100%;min-height:56px;margin:10px 0;padding:14px;line-height:1.4}.option b{font-size:14px;color:#63736b}.good{background:#ddf3e9!important;border-color:#218052;color:#155537;opacity:1!important}.bad{background:#fde8e4!important;border-color:#a93c30;color:#8b2c20;opacity:1!important}progress{height:8px;width:100%;accent-color:var(--green);margin:10px 0}#clock{font-size:24px;font-variant-numeric:tabular-nums}#feedback{min-height:23px;font-size:14px;margin:12px 0}.metric{font-size:25px;font-weight:750;letter-spacing:-.6px;font-variant-numeric:tabular-nums}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.actions{display:grid;gap:8px;margin-top:16px}table{width:100%;border-collapse:collapse;font-size:13px}td,th{text-align:left;padding:9px 4px;border-bottom:1px solid #e9eeeb;font-variant-numeric:tabular-nums}th{color:#5a6a62;font-weight:550}#account{margin-bottom:12px}#account:not(:empty){padding:0}#account .accountbody{padding:13px}#account-toggle{width:100%;text-align:left;padding:12px;display:flex;justify-content:space-between;align-items:center}#auth-form{display:grid;gap:8px;margin-top:10px}#auth-form input,textarea{width:100%;padding:12px;border:1px solid #cbd7d0;border-radius:9px;background:#fff;color:inherit}#auth-form .row button{flex:1}#sync-status{font-size:12px;margin-top:6px;line-height:1.4}#sync-status:empty{display:none}#message,#auth-msg{font-size:13px;color:#8b4323;white-space:pre-wrap}#account-email{overflow-wrap:anywhere}textarea{height:270px}details summary{cursor:pointer}details summary::marker{color:#789388}.review{border-top:1px solid #e3eae6;padding-top:10px;margin-top:10px}.review p{margin:4px 0}.tag{font-size:12px;background:#e9f3ee;border-radius:999px;padding:5px 9px;color:#21604b}.foot{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.foot button{font-size:13px;min-height:38px;padding:8px}.sr-only{position:absolute;left:-9999px}@media(min-width:560px){main{padding:28px 20px}section{padding:22px}}
+</style>
+<script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.js"></script>
+<script defer src="bank.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body><main><header><h1>English Recall</h1><span class="tag" id="top-status">Practice</span></header>
+<section id="account"></section><div id="message" role="status"></div><div id="app"></div></main></body>
+</html>
